@@ -11,7 +11,7 @@ La estructura del front end que se definió para este año sera la creación de 
    1) Pagina inicial o Home : (Encargados Cristian Bareto & Nestor s.)
                              
                         1. La cual contara con barra de navegación.
-                        2. Un carrusel para mostrar la información más importante del SLUD.
+                        2. Un carrusel para mostrar la información más importante del SLUD y link a conferencistas.
                         3. La información básica del Evento.
                         4. Pie de página con los Patrocinadores del evento.
 
@@ -24,7 +24,7 @@ La estructura del front end que se definió para este año sera la creación de 
    3) Pagina Programación del evento : (Encargados Daniel Cucaita & Juan Felipe R)
 
                         1. Cronograma básico del evento.
-                        2. Filtro para búsqueda de conferencias y conferencistas.
+                        2. Filtro para búsqueda de tema de conferencias y conferencistas.
 
    4) Registro de conferencia : (Encargados Leidy Bautista)
 
